@@ -1,0 +1,11 @@
+*
+!package.json
+!package-lock.json
+!index.html
+!*.jsx
+!pdf.js
+!style.css
+!public/
+!public/sales-50000.csv
+!requirements.txt
+!server.py
